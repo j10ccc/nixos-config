@@ -11,6 +11,8 @@
     enable = true;
     brews = [ "mas" ];
     casks = [
+      "antigravity"
+      "google-gemini"
       "snipaste"
       "maccy"
       "ungoogled-chromium"
