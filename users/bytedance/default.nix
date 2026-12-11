@@ -16,7 +16,6 @@
     casks = [
       "snipaste"
       "maccy"
-      "ungoogled-chromium"
       "stats"
       "the-unarchiver"
       "telegram"
